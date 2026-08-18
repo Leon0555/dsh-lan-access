@@ -1,7 +1,7 @@
 {
   "name": "dsh-lan-access",
-  "version": "0.1.0",
-  "description": "DSH plugin: bind the Web GUI to 0.0.0.0 for LAN access and polyfill crypto.randomUUID for non-secure (LAN HTTP) contexts. Trusted networks only.",
+  "version": "0.2.0",
+  "description": "DSH plugin: bind the Web GUI to 0.0.0.0 for LAN access, polyfill crypto.randomUUID for non-secure (LAN HTTP) contexts, and optionally gate HTTP with Basic Auth. Trusted networks only.",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -19,7 +19,8 @@
     "lan",
     "局域网",
     "remote-access",
-    "randomuuid"
+    "randomuuid",
+    "basic-auth"
   ],
   "author": "Leon0555",
   "repository": {
